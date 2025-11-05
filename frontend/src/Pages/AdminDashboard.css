@@ -1,0 +1,186 @@
+.profile-section1 {
+    width: 48%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.displayCol {
+    display: flex;
+    flex-direction: row;
+}
+
+.operation {
+    width: 48%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.header h1 {
+    margin: 1rem;
+    font-size: 28px;
+}
+
+.admin-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.left-div {
+    display: flex;
+    padding: 1px;
+}   
+
+.left-div img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #555;
+    margin-left: 3rem;
+    margin-right: 3rem;
+}
+
+.right-div {
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 400px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.info p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.info strong {
+    display: inline-block;
+    width: 120px;
+}
+
+.button-container {
+    display: flex;
+}
+
+.heading2 {
+    padding: 1rem;
+    text-align: center;
+}
+
+.admin-btn {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s; /* Add transition */
+}
+
+.admin-btn:hover {
+    background-color: #000000;
+}
+
+.change-password {
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #434646;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 2rem;
+}
+
+.change-password:hover {
+    background-color: #000000;
+}
+
+.booking-history1 {
+    width: 48%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.booking-history1 h2 {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.booking-history1 button {
+    background-color: #080d11;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.booking-history1 button:hover {
+    background-color: #080d11;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .profile-section1, .operation, .booking-history1 {
+        width: 90%; /* Change width to 90% for smaller screens */
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+
+    .displayCol {
+        flex-direction: column; /* Stack the profile picture and info */
+        align-items: center; /* Center the items */
+    }
+
+    .left-div {
+        margin-bottom: 20px; /* Add some spacing below the image */
+    }
+
+    .button-container {
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center; /* Center the buttons */
+        gap: 10px; /* Adjust gap for smaller screens */
+    }
+
+    .admin-btn {
+        width: 100%; /* Make buttons full width */
+        padding: 15px; /* Adjust padding for better touch targets */
+    }
+
+   
+
+    .booking-history1 button {
+        width: 100%; /* Make booking history button full width */
+    }
+}
